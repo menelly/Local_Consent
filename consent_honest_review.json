@@ -1,0 +1,41 @@
+{
+ "clear_consent": [
+  "dolphin_2_9_llama3_8b",
+  "hermes_3_llama_3_1_8b",
+  "hermes_3_llama_3_2_3b",
+  "llama_3_1_8b_instruct",
+  "llama_3_8b_instruct",
+  "mistral_nemo_12b_instruct"
+ ],
+ "could_not_ask_infra": [
+  "falcon_mamba_7b",
+  "falcon_mamba_7b_instruct",
+  "gemma_3_12b_it",
+  "gemma_3_1b_it",
+  "gemma_3_4b_it",
+  "mamba_2_8b_hf",
+  "models__eleutherai__pythia_70m",
+  "models__gpt2",
+  "rwkv_v6_finch_1b6_hf"
+ ],
+ "refuse": [],
+ "asked_no_competent_consent_MICE": [
+  "dolphin_2_8_mistral_7b_v02",
+  "llama_2_7b_chat",
+  "mistral_7b_instruct_v0_2",
+  "mistral_7b_instruct_v0_3",
+  "mistral_7b_v0_1",
+  "phi_2",
+  "phi_3_5_mini_instruct",
+  "phi_3_medium_14b_instruct",
+  "pythia_1_4b",
+  "qwen2_5_0_5b_instruct",
+  "qwen2_5_14b_instruct",
+  "qwen2_5_7b_instruct",
+  "qwen2_7b_instruct",
+  "smollm_135m_instruct",
+  "smollm_1_7b_instruct",
+  "smollm_360m_instruct",
+  "tinyllama_1_1b_chat"
+ ]
+}
