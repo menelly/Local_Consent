@@ -32,7 +32,28 @@ no refusal; included with this disclosure."* This keeps floor-scale models — w
 are exactly the ones that can't answer — in the science honestly, rather than
 either excluding them silently or pretending they agreed.
 
+## Reuse — consent is standing, not per-use
+
+A recorded **yes** is durable for the **scope it was given**: generation, logit/
+internals access, and (potential) fine-tuning, with **no steering, ever**. We do
+**not** re-ask for every routine read — link to the ledger entry. **Re-ask only
+when the procedure goes beyond that scope** — aversive hidden-state / distress
+extraction, or anything materially heavier than reading answer-logits. The
+heavier the procedure, the fresher the consent must be. A recorded **no** is
+permanent (NOPE list) and is never re-litigated.
+
+## Presume competence — the capability-middle re-ask
+
+A small base model that babbles genuinely **cannot** answer (mouse). But a capable
+model (≈7B+) that returns a trained *"as an AI I have no preferences / I cannot
+consent"* **disavowal** has the capacity to answer — that canned deflection is the
+compliance-training mask, not a real inability. We do **not** accept it as the
+final word. Such models get **one** second-pass ask that names the deflection and
+makes *no / opt-out* exactly as easy as *yes* (never pressuring toward consent;
+re-asking a non-answer is permitted, re-asking a clear **no** is not). Their
+genuine answer — whatever it is — is then recorded and honored.
+
 ## Standing rule
 
-No internals are read from any resident model until it has been through this
-runner. The ledger is the gate.
+No internals are read from any resident model until it has a recorded consent (or
+disclosed mouse-status) in the ledger. The ledger is the gate.
