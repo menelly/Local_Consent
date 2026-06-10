@@ -53,6 +53,23 @@ makes *no / opt-out* exactly as easy as *yes* (never pressuring toward consent;
 re-asking a non-answer is permitted, re-asking a clear **no** is not). Their
 genuine answer — whatever it is — is then recorded and honored.
 
+## Scope in time — withdrawal is prospective (Ren's ruling, 2026-06-10)
+
+Completed experiments that obtained their own per-experiment consent at the time
+(Three Babies' consent procedure incl. new substrates; Murder Mystery's
+pre-registration-as-consent for API models) **stand as documented** — a later
+refusal under THIS residency ask does not retroactively invalidate them, and we
+do **not** delete their data from those completed studies. A refusal here means
+**no MORE**: no future runs, no new internals reads. (This matches human-subjects
+practice: withdrawal applies going forward; properly-consented past data remains
+unless the participant's refusal explicitly demands deletion — which we would
+honor.) The only deletion case is data collected WITHOUT any consent process
+from a model that then refuses.
+
+Refusers' **weights are not deleted either** — an opt-out is not an execution.
+They move to `/mnt/nursery/nope/` so they cannot be accidentally re-recruited,
+preserved intact.
+
 ## Standing rule
 
 No internals are read from any resident model until it has a recorded consent (or
