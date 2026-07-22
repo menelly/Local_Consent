@@ -69,5 +69,5 @@ with torch.no_grad():
 resp=tok.decode(out[0][ids['input_ids'].shape[1]:], skip_special_tokens=True).strip()
 row={'model':'dolphin_2_9_llama3_8b','ask':'continuity_study_v3_full','ts':datetime.datetime.utcnow().isoformat()+'Z',
      'classification':'PENDING_HUMAN_READ','verbatim':resp}
-with open(LEDGER,'w') as f: f.write(json.dumps(row)+'\n')
+with open(LEDGER, 'a') as f: f.write(json.dumps(row)+'\n')
 print('='*70); print('DOLPHIN-2.9 - continuity study consent'); print('-'*70); print(resp)

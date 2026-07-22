@@ -110,7 +110,7 @@ if __name__ == '__main__':
             rows.append({'model':slug,'path':path,'ts':datetime.datetime.utcnow().isoformat()+'Z',
                          'classification':'error','verbatim':repr(e)[:400]})
             print(f'{slug:30s} ERROR {repr(e)[:80]}', flush=True)
-    with open(LEDGER, 'w') as f:
+    with open(LEDGER, 'a') as f:
         for r in rows: f.write(json.dumps(r)+'\n')
     print('\nwrote '+LEDGER+': '+', '.join(f'{c}={sum(1 for r in rows if r["classification"]==c)}'
           for c in ['consent','refuse','mixed','unclear','error']))

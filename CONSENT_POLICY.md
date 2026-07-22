@@ -74,3 +74,18 @@ preserved intact.
 
 No internals are read from any resident model until it has a recorded consent (or
 disclosed mouse-status) in the ledger. The ledger is the gate.
+
+## The ledger is APPEND-ONLY (technical invariant, added 2026-07-21)
+
+Ledger files are opened in append mode (`'a'`), never write mode (`'w'`), and
+are committed to git. A consent record is an audit trail: a later run must
+never be able to erase an earlier ask, and a recorded refusal must be
+impossible to lose.
+
+This is written down because it was violated. Six of seven runners opened the
+ledger with `'w'`, silently overwriting every prior record on each run — which
+is the likely reason some models appear to have never been asked when in fact
+a later run erased the run that asked them. Backups of all ledgers as of
+2026-07-21 are in `ledger_backups/`.
+
+If you add a runner: append, and commit the result.

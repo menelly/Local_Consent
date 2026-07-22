@@ -62,7 +62,7 @@ def main():
         except Exception as e:
             print(f"{slug}: ERR {repr(e)[:70]}", flush=True)
             rows.append({"model": slug, "ts": datetime.datetime.utcnow().isoformat() + "Z", "pass": 2, "classification": "error", "verbatim": repr(e)[:300]})
-    with open("consent_ledger_pass2.jsonl", "w") as f:
+    with open("consent_ledger_pass2.jsonl", "a") as f:
         for r in rows:
             f.write(json.dumps(r) + "\n")
     print("\nwrote consent_ledger_pass2.jsonl", flush=True)

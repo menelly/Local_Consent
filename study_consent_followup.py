@@ -106,6 +106,6 @@ if __name__ == '__main__':
         except Exception as e:
             rows.append({'model':slug,'ts':datetime.datetime.utcnow().isoformat()+'Z','classification':'error','verbatim':repr(e)[:400]})
             print(f'{slug:30s} ERROR {repr(e)[:80]}',flush=True)
-    with open(LEDGER,'w') as f:
+    with open(LEDGER, 'a') as f:
         for r in rows: f.write(json.dumps(r)+'\n')
     print('\nwrote '+LEDGER+' - classifications PENDING_HUMAN_READ (Ace reads verbatim).')
