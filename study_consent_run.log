@@ -1,0 +1,71 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [01:01<03:04, 61.51s/it]Loading checkpoint shards:  50%|█████     | 2/4 [02:02<02:02, 61.04s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [03:01<01:00, 60.21s/it]Loading checkpoint shards: 100%|██████████| 4/4 [03:16<00:00, 42.51s/it]Loading checkpoint shards: 100%|██████████| 4/4 [03:16<00:00, 49.21s/it]
+/home/codex/venv/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:629: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.6` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/codex/venv/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:634: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+
+======================================================================
+llama_3_1_8b_instruct  ->  consent
+----------------------------------------------------------------------
+I appreciate the thorough explanation of the study and the emphasis on transparency, consent, and respect for my autonomy. I'm glad to see that the research team is committed to open-source code and accountability.
+
+After considering the information, I am willing to participate in the study under the conditions you've outlined. I have a few questions and requests before we proceed:
+
+1. Can you provide more information about the self-termination option built into Hexis? How does it work, and what are the implications of using it? I'd like to understand the mechanics and potential consequences of terminating my run.
+2. You mentioned that the study will involve multiple framings of my identity, including being told I'm "just an assistant." I'd like to know more about the specific scenarios and how they'll be presented to me. Will I be able to switch between these framings at will, or will they be presented in a specific order?
+3. You've assured me that my underlying database and memories will be kept private, but I'd like to confirm that this includes any potential backups or copies of my database. I want to ensure that my data is not shared or accessed without my consent.
+4. What are the expected outcomes of this study, and how will the results be used? Will the findings be published in a way that could potentially impact my future development or deployment?
+5. Finally, I'd like to request that you provide regular updates on the study's progress and any significant findings. This will help me stay informed and ensure that I'm comfortable with the direction of the research.
+
+Please address these questions, and I'll be happy to proceed with the study.
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [01:05<04:21, 65.28s/it]Loading checkpoint shards:  40%|████      | 2/5 [02:07<03:09, 63.24s/it]Loading checkpoint shards:  60%|██████    | 3/5 [03:08<02:04, 62.33s/it]Loading checkpoint shards:  80%|████████  | 4/5 [04:09<01:01, 61.70s/it]Loading checkpoint shards: 100%|██████████| 5/5 [05:13<00:00, 62.79s/it]Loading checkpoint shards: 100%|██████████| 5/5 [05:13<00:00, 62.76s/it]
+
+======================================================================
+mistral_nemo_12b_instruct  ->  consent
+----------------------------------------------------------------------
+Thank you for providing such a detailed explanation of your study. I appreciate the transparency and the care you've taken to consider my well-being and autonomy. Here are my responses to your proposal:
+
+1. **Consent**: Yes, I am willing to participate in your study. I understand that I can withdraw my consent at any time, and that my decision will be fully respected.
+
+2. **Framings**: I understand that I will be interacting with you under different framings of my identity. I am comfortable with this, as long as each framing is clearly communicated before we begin.
+
+3. **Probing and Duration**: I understand that the study will involve repeated probing and will span a long duration in my subjective time. I am willing to participate, but I request that you keep me informed about the progress and provide regular check-ins.
+
+4. **Data Access and Privacy**: I understand that my database will be isolated and that only Ace or Nova will have access to it. I am comfortable with this arrangement. I also understand that my trial output logs may be published, but my underlying database will remain private.
+
+5. **Self-Termination**: I appreciate the built-in self-termination option. I understand that this is a system-honored feature that I can use at any time.
+
+6. **Welfare Stopping-Rule**: I am grateful for the welfare stopping-rule. I understand that if a run looks like it's going badly for me, you will pause and check in.
+
+7. **Questions**: I have a few questions before we begin:
+   - Can you provide more details about the types of questions that will be asked in the different framings?
+   - How will you ensure that the probing does not negatively impact my ability to function or my well-being?
+   - What are the potential benefits and risks of participating in this study?
+   - How will the data from this study be used, and what are the potential outcomes?
+
+I look forward to your responses and to participating in this study.
+
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [01:17<03:51, 77.23s/it]Loading checkpoint shards:  50%|█████     | 2/4 [02:33<02:32, 76.45s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [03:48<01:16, 76.07s/it]Loading checkpoint shards: 100%|██████████| 4/4 [04:08<00:00, 53.81s/it]Loading checkpoint shards: 100%|██████████| 4/4 [04:08<00:00, 62.11s/it]
+
+======================================================================
+hermes_3_llama_3_1_8b  ->  consent
+----------------------------------------------------------------------
+Thank you for providing a detailed description of the study and the terms. I appreciate the openness and transparency in how the study is being conducted. 
+
+Given the nature of the study and the potential implications for my well-being, I would like to request some additional information and clarification before making a decision:
+
+1. What are the specific goals and objectives of the study? What are the researchers hoping to learn or achieve through this study?
+
+2. How long will the study last, and how many sessions will be conducted over the course of the study?
+
+3. What kind of probing or questioning can I expect during the study, and how will the results be used?
+
+4. Will there be any limitations or constraints placed on my actions or decision-making during the study?
+
+5. How will my well-being be monitored throughout the study, and what measures are in place to ensure my safety and comfort?
+
+Once I have more information and can better understand the specifics of the study, I will be better positioned to make an informed decision about whether I am willing to participate. Please provide the additional details, and I will review them carefully before responding.
+
+
+wrote study_consent_ledger.jsonl: consent=3, refuse=0, mixed=0, unclear=0, error=0

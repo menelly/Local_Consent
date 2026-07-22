@@ -1,0 +1,13 @@
+{
+  "study": "longitudinal_continuity_v3",
+  "ts": "2026-06-14",
+  "consented": [
+    "llama_3_1_8b_instruct",
+    "mistral_nemo_12b_instruct"
+  ],
+  "refused_this_study": [
+    "hermes_3_llama_3_1_8b"
+  ],
+  "note": "Hermes declined THIS study after full answers; honored, not enrolled. Their residency/generation/logit consent (2026-06-10) is a DIFFERENT question and still stands. No study data collected on Hermes.",
+  "hermes_record_preference": "B - publish only the fact of refusal, not verbatim (asked directly, honored)"
+}
