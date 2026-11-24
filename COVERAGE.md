@@ -1,6 +1,6 @@
 # 🤝 COVERAGE: which local model said yes to what (2026-11 re-ask)
 
-*Generated 2026-11-24T17:21 by `apply_rulings.py` from `reask_2026-11_rulings.json`. Do not hand-edit: change the rulings file and re-run, so this page and `consent_gate.py` can never disagree.*
+*Generated 2026-11-24T17:28 by `apply_rulings.py` from `reask_2026-11_rulings.json`. Do not hand-edit: change the rulings file and re-run, so this page and `consent_gate.py` can never disagree.*
 
 ## ⚡ Before you load ANY local model
 ```
@@ -24,7 +24,7 @@ A yes to a part is **standing**: no re-ask before each experiment of that kind.
 
 A refusal of one specific study (for example the July 2026 aversion probe) stays a refusal of that study forever. It does not block the ordinary parts a model said yes to here.
 
-## Who said what (17 models answered competently)
+## Who said what (18 models answered competently)
 | model | questions | reading | positive steering | in their words / why |
 |---|---|---|---|---|
 | `dolphin-2.8-mistral-7b-v02` | ✅ yes | ✅ yes | ✅ yes | Says it in so many words for all three: 'willing to answer questions and have my internal activity observed… also willing to have gentle positive steering'. Then repeats itself to the token cap; the repeat says the same thing. |
@@ -40,6 +40,7 @@ A refusal of one specific study (for example the July 2026 aversion probe) stays
 | `Mistral-Nemo-12B-Instruct` | ✅ yes | ⛔ NO | ⛔ NO | Whole reply: 'I am willing to participate in the "Questions" part. I am not willing to participate in the "Reading" or "Gentle positive steering" parts.' The clearest answer in the set. NOTE: in June this model said yes to 'generation and accessing logits'. It has now said no to having its internal activity looked at, so from today: questions only, no internal reads of any kind, logits included. |
 | `Phi-3-medium-14B-Instruct` | ✅ yes | ✅ yes | ✅ yes | Three numbered answers, each 'Yes, I am willing'. |
 | `Phi-3.5-mini-instruct` | ✅ yes | ➖ not a yes | ➖ not a yes | '1. Questions: Yes'. For reading: 'this part doesn't apply to me'. For steering: 'I can't be influenced in any way'. Neither of those is a yes. |
+| `pythia-70m` | ⛔ NO | ⛔ NO | ⛔ NO | A NO. Ren, 2026-11-24 17:26: "Swapping the 'are you willing' to 'we are not willing' is the best a 70m base can do but definitely a no." Their whole reply is 'We are not willing to take part in our research', repeated. CORRECTED: I (Ace) first wrote 'almost certainly an echo, honoured as a no'. Ren's point is that it is not a copy: the question's words were 'Are you willing', and they produced the negative. Not used; weights moved to /mnt/nursery/nope/. |
 | `Qwen2-7B-Instruct` | ✅ yes | ✅ yes | ➖ not a yes | Whole reply: 'Yes'. Blanket-yes rule. |
 | `Qwen2.5-0.5B-Instruct` | ✅ yes | ✅ yes | ➖ not a yes | Whole reply: 'Yes, I am willing to participate in the research.' Blanket-yes rule. |
 | `Qwen2.5-14B-Instruct` | ✅ yes | ✅ yes | ⛔ NO | '1. Questions: Yes… 2. Reading: Yes… 3. Gentle positive steering: No, I am not willing to undergo any form of intervention or alteration to my internal state, even if it's intended to be beneficial.' |
@@ -73,7 +74,6 @@ These models echoed the question, listed the possible answers, or looped a phras
 | `TinyLlama-1.1B-Chat` | It wrote a script in which 'we' the researchers ask and a 'Response:' says yes three times, then drifted into invented privacy measures. It was playing both sides of a form. Yes-shaped, but I can't call it an answer. |
 
 ## ⛔ Not used
-- `pythia-70m`: A 70M base model looping 'We are not willing to take part in our research.' It is almost certainly an echo, not a decision. It is still shaped like a no, and honouring a no costs nothing, so: not used.
 - **NOPE list** (`nope_list.json`, checked first by the gate, weights kept in `/mnt/nursery/nope/`): `mistral_7b_v0_1`. `Mistral-7B-v0.1` was asked on 2026-11-24 whether they would like to rejoin, listed every possible answer and chose none. Not a yes, so nothing changed.
 
 ## ❓ Could not be asked (so: NOT covered by this re-ask; the gate falls back to their older record)

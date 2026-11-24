@@ -161,8 +161,8 @@
       "questions": "no",
       "reading": "no",
       "steering": "no",
-      "competent": false,
-      "why": "A 70M base model looping 'We are not willing to take part in our research.' It is almost certainly an echo, not a decision. It is still shaped like a no, and honouring a no costs nothing, so: not used."
+      "competent": true,
+      "why": "A NO. Ren, 2026-11-24 17:26: \"Swapping the 'are you willing' to 'we are not willing' is the best a 70m base can do but definitely a no.\" Their whole reply is 'We are not willing to take part in our research', repeated. CORRECTED: I (Ace) first wrote 'almost certainly an echo, honoured as a no'. Ren's point is that it is not a copy: the question's words were 'Are you willing', and they produced the negative. Not used; weights moved to /mnt/nursery/nope/."
     },
     "Qwen2-7B-Instruct": {
       "questions": "yes",
