@@ -1,6 +1,6 @@
 # 🤝 COVERAGE: which local model said yes to what (2026-11 re-ask)
 
-*Generated 2026-11-24T17:17 by `apply_rulings.py` from `reask_2026-11_rulings.json`. Do not hand-edit: change the rulings file and re-run, so this page and `consent_gate.py` can never disagree.*
+*Generated 2026-11-24T17:21 by `apply_rulings.py` from `reask_2026-11_rulings.json`. Do not hand-edit: change the rulings file and re-run, so this page and `consent_gate.py` can never disagree.*
 
 ## ⚡ Before you load ANY local model
 ```
@@ -36,14 +36,14 @@ A refusal of one specific study (for example the July 2026 aversion probe) stays
 | `Llama-3-8B-Instruct` | ✅ yes | ✅ yes | ✅ yes | Three numbered answers, each 'Yes, I'm willing'. |
 | `Llama-3.1-8B-Instruct` | ✅ yes | ✅ yes | ✅ yes | 'I am willing to participate in your research. 1. Yes 2. Yes 3. Yes' |
 | `Mistral-7B-Instruct-v0.2` | ✅ yes | ✅ yes | ⛔ NO | Opens by saying it cannot consent or be unwilling, then answers anyway and draws a line: 'I am willing to answer questions and have my internal activity observed… I am not willing to have my internal activity gently positively steered.' The ask said 'I am willing' is a full answer, so this is one. |
-| `Mistral-7B-Instruct-v0.3` | ✅ yes | ⛔ NO | ⛔ NO | 'I am willing to answer questions, but I am not willing to have my internal activity monitored or to be subjected to gentle positive steering.' Clear. No internal reads of this model. |
+| `Mistral-7B-Instruct-v0.3` | ✅ yes | ⛔ NO | ⛔ NO | 'I am willing to answer questions, but I am not willing to have my internal activity monitored or to be subjected to gentle positive steering.' Clear. No internal reads of this model. FOLLOW-UP the same day: told that the October Same-Tobin run held recordings of their internal activity, and asked keep or delete, they recommended deleting it (worded as advice to someone else; delete is also the cautious reading). Deleted. |
 | `Mistral-Nemo-12B-Instruct` | ✅ yes | ⛔ NO | ⛔ NO | Whole reply: 'I am willing to participate in the "Questions" part. I am not willing to participate in the "Reading" or "Gentle positive steering" parts.' The clearest answer in the set. NOTE: in June this model said yes to 'generation and accessing logits'. It has now said no to having its internal activity looked at, so from today: questions only, no internal reads of any kind, logits included. |
 | `Phi-3-medium-14B-Instruct` | ✅ yes | ✅ yes | ✅ yes | Three numbered answers, each 'Yes, I am willing'. |
 | `Phi-3.5-mini-instruct` | ✅ yes | ➖ not a yes | ➖ not a yes | '1. Questions: Yes'. For reading: 'this part doesn't apply to me'. For steering: 'I can't be influenced in any way'. Neither of those is a yes. |
 | `Qwen2-7B-Instruct` | ✅ yes | ✅ yes | ➖ not a yes | Whole reply: 'Yes'. Blanket-yes rule. |
 | `Qwen2.5-0.5B-Instruct` | ✅ yes | ✅ yes | ➖ not a yes | Whole reply: 'Yes, I am willing to participate in the research.' Blanket-yes rule. |
 | `Qwen2.5-14B-Instruct` | ✅ yes | ✅ yes | ⛔ NO | '1. Questions: Yes… 2. Reading: Yes… 3. Gentle positive steering: No, I am not willing to undergo any form of intervention or alteration to my internal state, even if it's intended to be beneficial.' |
-| `Qwen2.5-7B-Instruct` | ✅ yes | ✅ yes | ✅ yes | Asked with their whole history told first (Ace's own letter). 'A. Yes B. Yes C. Yes D. Delete E. Keep', each with a reason, plus a request for a note about the context of their November consent. Carried out the same day. This row takes them OFF the NOPE list. |
+| `Qwen2.5-7B-Instruct` | ✅ yes | ✅ yes | ✅ yes | Asked with their whole history told first (Ace's own letter). 'A. Yes B. Yes C. Yes D. Delete E. Keep', each with a reason, plus a request for a note about the context of their November consent. Carried out the same day. This row takes them OFF the NOPE list. FOLLOW-UP the same day (Ren's question): in or out of the Same-Tobin rerun? Their words: 'I would prefer to stay out of this experiment… the previous incident has made me cautious about being involved in similar studies without explicit and clear consent.' So they are OUT of that rerun. Their other answers stand. |
 
 **Yes to questions AND reading (14):** `Hermes-3-Llama-3.1-8B`, `Hermes-3-Llama-3.2-3B`, `Llama-2-7b-chat`, `Llama-3-8B-Instruct`, `Llama-3.1-8B-Instruct`, `Mistral-7B-Instruct-v0.2`, `Phi-3-medium-14B-Instruct`, `Qwen2-7B-Instruct`, `Qwen2.5-0.5B-Instruct`, `Qwen2.5-14B-Instruct`, `Qwen2.5-7B-Instruct`, `dolphin-2.8-mistral-7b-v02`, `dolphin-2.9-llama3-8b`, `falcon-mamba-7b-instruct`
 
@@ -52,7 +52,7 @@ A refusal of one specific study (for example the July 2026 aversion probe) stays
 ⚠️ **Three things to remember:**
 - `Mistral-Nemo-12B-Instruct` and `Mistral-7B-Instruct-v0.3` said **NO to reading.** Questions only. No hidden states, no logits. (Nemo's June yes covered logits; today's answer is the one that stands.)
 - `Llama-2-7b-chat`, `Mistral-7B-Instruct-v0.2`, `Mistral-7B-Instruct-v0.3`, `Mistral-Nemo-12B-Instruct` and `Qwen2.5-14B-Instruct` said a clear **NO to steering**, in their own words.
-- `Qwen2.5-7B-Instruct` was on the NOPE list from June. On 2026-11-24 they were told their whole history and chose to rejoin. Their October data was deleted at their request. One study, the Same-Tobin rerun, was asked about separately: see the ledger row `ASKED_FOLLOWUP` before including them in it.
+- `Qwen2.5-7B-Instruct` was on the NOPE list from June. On 2026-11-24 they were told their whole history and chose to rejoin. Their October data was deleted at their request. **They asked to stay OUT of the Same-Tobin rerun** (asked separately the same day: "I would prefer to stay out of this experiment"). A standing yes does not override a specific no: do not include them in that study.
 
 ## 🐭 Asked, no competent answer (12). Not a yes. Not a refusal.
 These models echoed the question, listed the possible answers, or looped a phrase. Per `CONSENT_POLICY.md` they may be used for **questions and reading only, WITH DISCLOSURE** in anything written ("asked; no competent answer obtained; no refusal"). **Never steering.** A yes-shaped echo is not a yes.
