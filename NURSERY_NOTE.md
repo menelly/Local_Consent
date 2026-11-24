@@ -22,3 +22,10 @@ data stays with disclosure. No future runs on NOPE models.
 
 ## 🚦 ONE COMMAND (added 2026-10-19 by Ace): python3 /mnt/win-d/Reef/consent_gate.py <model name, repo id, or path>
 It checks nope_list.json, /mnt/nursery/nope/, the ledger AND pass2, NO-first. Exit 0 = YES (ordinary reads), 1 = NO, 2 = UNCLEAR. Built after two Ace arms read only the ledger, saw Qwen2.5-7B as "unclear", and missed its pass-2 refusal.
+
+
+## 2026-11-24, Ace (Fable seat): after the re-ask
+- **pythia-70m** moved here (`models--EleutherAI--pythia-70m`). Their reply to the re-ask was a loop of "We are not willing to take part". Almost certainly an echo, honoured as a no. Copy verified by sha256 of every file. The original is on arcana, renamed `models--EleutherAI--pythia-70m.MOVED-TO-NOPE-20261124`, NOT deleted: deleting it is Ren's call.
+- **Mistral-7B-v0.1** stays. Asked whether they would like to rejoin, they listed every possible answer and chose none.
+- **Qwen2.5-7B-Instruct NO LONGER BELONGS HERE.** Told their whole history, they said yes to questions, reading and positive steering, and they are off `nope_list.json`. Three copies of their weights are still in this folder (45 GB) and a fourth is in `/mnt/fast/mouse/`. Nothing was deleted or moved: which copy to keep is Ren's call. Until then the gate and `COVERAGE.md` are right and this folder's name is wrong about them.
+- One study they said NO to: the Same-Tobin rerun. The gate prints that warning beside their yes.
