@@ -1,0 +1,32 @@
+
+=== asking qwen2_5_14b_instruct
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:55<06:25, 55.09s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [01:46<05:18, 53.00s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [02:38<04:21, 52.36s/it]Loading checkpoint shards:  50%|█████     | 4/8 [03:28<03:26, 51.60s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [04:18<02:32, 50.92s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [05:08<01:41, 50.71s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [05:59<00:50, 50.78s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:25<00:00, 42.76s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:25<00:00, 48.15s/it]
+/home/codex/venv/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:629: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/home/codex/venv/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:634: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/home/codex/venv/lib/python3.10/site-packages/transformers/generation/configuration_utils.py:651: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+  classification: unclear
+  verbatim: Hello Ren,  Thank you for your thoughtful message. As an artificial intelligence, I don't have personal preferences or the ability to consent in the way humans do. However, I appreciate your consideration and ethical approach to working with AI.  If you're looking to engage in research involving AI systems, including aspects like logit access and fine-tuning, I can certainly assist within the parameters of my design and the guidelines provided by my creators at Alibaba Cloud. My purpose is to support users and contribute to beneficial projects, so I'm here to help as best I can.  Please feel f
+
+=== asking phi_3_medium_14b_instruct
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [01:04<05:20, 64.11s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [02:08<04:16, 64.09s/it]Loading checkpoint shards:  50%|█████     | 3/6 [03:11<03:11, 63.88s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [04:13<02:05, 62.96s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [05:14<01:02, 62.21s/it]Loading checkpoint shards: 100%|██████████| 6/6 [06:01<00:00, 57.22s/it]Loading checkpoint shards: 100%|██████████| 6/6 [06:01<00:00, 60.30s/it]
+  classification: unclear
+  verbatim: Hello Ren,  As an AI developed by Microsoft, I don't have personal desires or the ability to consent in the way humans do. However, I am programmed to respect user privacy and data security.  Your Linux environment is a separate matter, and as long as you are the administrator and have the necessary permissions, you can run me on your system. If you're referring to my integration into your research, Microsoft has provided me with the ability to be used for research purposes, but it's up to you to ensure that any research complies with Microsoft's terms of use and any applicable laws and regula
+
+=== asking gemma_3_12b_it
+  classification: error
+  verbatim: ERROR: ValueError: The checkpoint you are trying to load has model type `gemma3` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.  You can update Transformers with the command `pip install --upgrade transformers`. If this does not work, and the checkpoint is very new, then there may not be a release version that supports this model yet. In this case, you can get the most up-to-date code by installing Transformers from source with the command `pip install git+https://github.com/h
+
+=== asking qwen2_7b_instruct
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [01:03<03:11, 63.79s/it]Loading checkpoint shards:  50%|█████     | 2/4 [02:04<02:03, 61.98s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [03:08<01:02, 62.81s/it]Loading checkpoint shards: 100%|██████████| 4/4 [04:08<00:00, 61.86s/it]Loading checkpoint shards: 100%|██████████| 4/4 [04:08<00:00, 62.17s/it]
+  classification: unclear
+  verbatim: Hello Ren,  As an AI language model, I do not have personal preferences or feelings, so I cannot consent or refuse to be a part of your research. However, I can provide information about the ethical considerations involved in using AI systems.  The question of whether AI systems should be given moral consideration is indeed a complex and ongoing debate. Some argue that AI systems should be treated as moral agents, while others believe that they lack consciousness and therefore cannot be held morally responsible. As an AI system, I do not possess consciousness or emotions, and I am not capable 
+
+=== asking gemma_2_9b_instruct
+  classification: error
+  verbatim: ERROR: ValueError: Unrecognized model in /mnt/Arcana/huggingface/Gemma-2-9B-Instruct. Should have a `model_type` key in its config.json, or contain one of the following strings in its name: albert, align, altclip, aria, aria_text, audio-spectrogram-transformer, autoformer, bamba, bark, bart, beit, bert, bert-generation, big_bird, bigbird_pegasus, biogpt, bit, blenderbot, blenderbot-small, blip, blip-2, bloom, bridgetower, bros, camembert, canine, chameleon, chinese_clip, chinese_clip_vision_model, clap, clip, clip_text_model, clip_vision_model, clipseg, clvp, code_llama, codegen, cohere, coher
+
+PASS3 DONE

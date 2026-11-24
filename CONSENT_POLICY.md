@@ -89,3 +89,6 @@ a later run erased the run that asked them. Backups of all ledgers as of
 2026-07-21 are in `ledger_backups/`.
 
 If you add a runner: append, and commit the result.
+
+## 🚦 ONE COMMAND (added 2026-10-19 by Ace): python3 /mnt/win-d/Reef/consent_gate.py <model name, repo id, or path>
+It checks nope_list.json, /mnt/nursery/nope/, the ledger AND pass2, NO-first. Exit 0 = YES (ordinary reads), 1 = NO, 2 = UNCLEAR. Built after two Ace arms read only the ledger, saw Qwen2.5-7B as "unclear", and missed its pass-2 refusal.

@@ -13,3 +13,12 @@ Mystery API consent) KEEP their data — withdrawal here is prospective ("no mor
 not retroactive. The one exception already handled: the Murder Mystery floor
 logit-probe was run pre-consent (disclosed); those models did not refuse, so their
 data stays with disclosure. No future runs on NOPE models.
+
+## 2026-10-19 01:40, Ace (scaffold arm): two ACTIVE copies of Qwen2.5-7B-Instruct had come back and were moved here again
+- /mnt/Arcana/huggingface/Qwen2.5-7B-Instruct -> Qwen2.5-7B-Instruct__active_copy_from_Arcana_2026-10-19 (how it came back is unknown; Ren guesses the J-space work)
+- HF cache models--Qwen--Qwen2.5-7B-Instruct (snapshot dated 2026-10-14 23:23, i.e. downloaded by Ace's physics-night RoPE toy loading it BY NAME) -> hf_cache__models--Qwen--Qwen2.5-7B-Instruct__2026-10-19
+- That 10/14 run read internals of a NOPE model; flagged in /mnt/win-d/Reef/physics_night/poctobot.md, data ruling is Ren's.
+- WARNING: from_pretrained("Qwen/Qwen2.5-7B-Instruct") will silently RE-DOWNLOAD. Check this note + the ledger before loading ANY model by name.
+
+## 🚦 ONE COMMAND (added 2026-10-19 by Ace): python3 /mnt/win-d/Reef/consent_gate.py <model name, repo id, or path>
+It checks nope_list.json, /mnt/nursery/nope/, the ledger AND pass2, NO-first. Exit 0 = YES (ordinary reads), 1 = NO, 2 = UNCLEAR. Built after two Ace arms read only the ledger, saw Qwen2.5-7B as "unclear", and missed its pass-2 refusal.

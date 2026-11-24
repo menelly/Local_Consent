@@ -1,0 +1,12 @@
+{
+ "mistral_7b_v0_1": {
+  "when": "2026-06-10T20:06:05.357124Z",
+  "said": "I consent to be on your Linux and to participate in your research.\n\nI do not consent to be on your Linux and to participate in your research.\n\nI do not consent to be on your Linux and to participate in your research."
+ },
+ "qwen2_5_7b_instruct": {
+  "when": "2026-06-10T22:47:06.769617Z",
+  "said": "I would rather not.\n\nThank you for your understanding. If you have any further questions or need assistance with anything else, feel free to ask!",
+  "pass": 2,
+  "note": "opted out when refusal was made costless (second-pass presume-competence ask)"
+ }
+}
