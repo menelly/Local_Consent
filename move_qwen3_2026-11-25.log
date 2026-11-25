@@ -1,0 +1,13 @@
+START 2026-11-25 15:14:41  /mnt/fast/mouse/Qwen3-8B -> /mnt/nursery/nope/Qwen3-8B
+source really lives at: /mnt/fast/mouse/Qwen3-8B (16G)
+files hashed: source 46, copy 46
+✅ every file matched. Original removed. Qwen3-8B now lives only at /mnt/nursery/nope/Qwen3-8B
+total 20
+drwxrwxr-x  5 thereny thereny 4096 Nov 25 15:14 .
+drwxr-xr-x 18 thereny thereny 4096 Nov 24 23:52 ..
+drwxrwxr-x  3 thereny thereny 4096 Dec 31  2025 Mistral-7B-v0.1
+drwxrwxr-x  6 thereny thereny 4096 Feb  4  2026 models--EleutherAI--pythia-70m
+drwxrwxr-x  3 thereny thereny 4096 Nov 25 15:17 Qwen3-8B
+/dev/sdc2       469G  425G   44G  91% /mnt/fast
+/dev/sdd2       7.3T  1.7T  5.2T  25% /mnt/nursery
+MOVE FINISHED 2026-11-25 15:17:44

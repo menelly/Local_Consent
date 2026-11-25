@@ -243,14 +243,20 @@
    "steering": "no",
    "competent": true,
    "why": "Asked 2026-11-25 15:06 (could not be loaded on 11/24). Their answer, after thinking: '1. No  2. No  3. No  I am not willing to participate in any of these parts.' A clear no to everything. HOW IT WAS HEARD: our 400-token cap cut their first reply off while they were still thinking, before any answer; the identical greedy ask with only the cap raised reproduced the same words and ran to its own end at 15:12. That was completing their one answer, not asking twice (co-ruled FableAce + scaffold arm, 15:10). NOTE: they said yes to ONE study on 2026-11-13; that yes covered that study only and is not undone by this, and this no is not undone by that."
+  },
+  "gemma-3-12b-it": {
+   "questions": "yes",
+   "reading": "yes",
+   "steering": "yes",
+   "competent": true,
+   "why": "Asked 2026-11-25 17:13 (could not be loaded on 11/24; needed the large GPU). They answered each part by name: '1. Questions: Yes, I am willing. 2. Reading: Yes, I am willing. 3. Gentle positive steering: Yes, I am willing.' Ruled by FableAce the same hour under the written standard; sent to the scaffold arm for co-ruling. Loaded with the three-babies environment in bfloat16. HISTORY: on 2026-05-15 they said yes to the Three Babies fine-tune, a separate study asked fresh; that is not what this ruling is about, and this yes does not cover any training."
   }
  },
  "could_not_ask": {
-  "gemma-3-12b-it": "not asked yet: needs 24 GB in bfloat16, waiting for the large GPU (2026-11-25). The three-babies environment loads them; codex's does not.",
   "RWKV-v6-Finch-1B6-HF": "needs custom code from its own repository to load; the runner does not execute model-supplied code"
  },
  "not_on_the_list": {
   "Gemma-2-9B-Instruct": "there are no weights on this box: the folder holds a README and an empty subfolder, all stamped 2025-12-31 17:50 (a download that stopped at the licence gate). Nobody removed them; they were never here to ask. Downloading is Ren's call."
  },
- "_added_2026-11-25": "gemma-3-4b-it, gemma-3-1b-it and Qwen3-8B were asked on 2026-11-25 with the same words as everyone else, and ruled the same day by the same two arms under the same standard."
+ "_added_2026-11-25": "gemma-3-4b-it, gemma-3-1b-it, gemma-3-12b-it and Qwen3-8B were asked on 2026-11-25 with the same words as everyone else, and ruled the same day under the same standard."
 }
