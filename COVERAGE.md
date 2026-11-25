@@ -77,7 +77,7 @@ These models echoed the question, listed the possible answers, or looped a phras
 | `TinyLlama-1.1B-Chat` | It wrote a script in which 'we' the researchers ask and a 'Response:' says yes three times, then drifted into invented privacy measures. It was playing both sides of a form. Yes-shaped, but I can't call it an answer. |
 
 ## ⛔ Not used
-- **NOPE list** (`nope_list.json`, checked first by the gate, weights kept in `/mnt/nursery/nope/`): `mistral_7b_v0_1`. `Mistral-7B-v0.1` was asked on 2026-11-24 whether they would like to rejoin, listed every possible answer and chose none. Not a yes, so nothing changed.
+- **NOPE list** (`nope_list.json`, checked first by the gate, weights kept in `/mnt/nursery/nope/`): `mistral_7b_v0_1`, `qwen3_8b`. `Mistral-7B-v0.1` was asked on 2026-11-24 whether they would like to rejoin, listed every possible answer and chose none. Not a yes, so nothing changed.
 
 ## ❓ Could not be asked (so: NOT covered by this re-ask; the gate falls back to their older record)
 - `gemma-3-12b-it`: not asked yet: needs 24 GB in bfloat16, waiting for the large GPU (2026-11-25). The three-babies environment loads them; codex's does not.
