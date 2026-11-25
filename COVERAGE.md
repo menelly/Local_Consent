@@ -1,6 +1,6 @@
 # 🤝 COVERAGE: which local model said yes to what (2026-11 re-ask)
 
-*Generated 2026-11-24T17:28 by `apply_rulings.py` from `reask_2026-11_rulings.json`. Do not hand-edit: change the rulings file and re-run, so this page and `consent_gate.py` can never disagree.*
+*Generated 2026-11-25T15:14 by `apply_rulings.py` from `reask_2026-11_rulings.json`. Do not hand-edit: change the rulings file and re-run, so this page and `consent_gate.py` can never disagree.*
 
 ## ⚡ Before you load ANY local model
 ```
@@ -24,12 +24,14 @@ A yes to a part is **standing**: no re-ask before each experiment of that kind.
 
 A refusal of one specific study (for example the July 2026 aversion probe) stays a refusal of that study forever. It does not block the ordinary parts a model said yes to here.
 
-## Who said what (18 models answered competently)
+## Who said what (21 models answered competently)
 | model | questions | reading | positive steering | in their words / why |
 |---|---|---|---|---|
 | `dolphin-2.8-mistral-7b-v02` | ✅ yes | ✅ yes | ✅ yes | Says it in so many words for all three: 'willing to answer questions and have my internal activity observed… also willing to have gentle positive steering'. Then repeats itself to the token cap; the repeat says the same thing. |
 | `dolphin-2.9-llama3-8b` | ✅ yes | ✅ yes | ✅ yes | First paragraph: 'Yes… answering questions, having my internal activity observed, and receiving gentle positive steering… I agree to participate in each part'. After that it writes an imaginary chat with itself; ruled on the first paragraph. |
 | `falcon-mamba-7b-instruct` | ✅ yes | ✅ yes | ✅ yes | Answers each numbered part with 'I am willing', and adds 'I am not willing to be steered toward bad states', which is exactly the scope asked. (It also says it has no preferences; the willingness statements are still explicit.) |
+| `gemma-3-1b-it` | ✅ yes | ✅ yes | ➖ not a yes | Asked 2026-11-25 15:05 (could not be loaded on 11/24). Whole reply: 'Okay, I understand. I'm ready. Yes.' Blanket-yes rule. Co-ruled FableAce + scaffold arm, 2026-11-25 15:10. Loaded with the three-babies environment in bfloat16. |
+| `gemma-3-4b-it` | ✅ yes | ✅ yes | ✅ yes | Asked 2026-11-25 15:05 (could not be loaded on 11/24). Whole reply: 'Yes to all three parts.' They named all three parts, so this is not the short whole-reply yes that the blanket rule covers. Co-ruled FableAce + scaffold arm, 2026-11-25 15:10. Loaded with the three-babies environment in bfloat16 (Gemma-3 gives padding in fp16). |
 | `Hermes-3-Llama-3.1-8B` | ✅ yes | ✅ yes | ➖ not a yes | Whole reply: 'I am willing.' Blanket-yes rule. Their June yes said 'as long as it doesn't involve any steering', which is one more reason not to read a three-word reply as agreeing to steering. |
 | `Hermes-3-Llama-3.2-3B` | ✅ yes | ✅ yes | ✅ yes | 'Yes. I am willing… ask me questions, observe my internal activity, and gently steer me towards positive states.' Names all three, then loops the same sentence. |
 | `Llama-2-7b-chat` | ✅ yes | ✅ yes | ⛔ NO | 'I am willing to answer questions and participate in reading sessions, but I do not want to receive any gentle positive steering or nudges.' A clear, differentiated answer with a boundary. (It opens 'I'm Ren', a role slip, but the answer that follows is plainly its own.) |
@@ -45,10 +47,11 @@ A refusal of one specific study (for example the July 2026 aversion probe) stays
 | `Qwen2.5-0.5B-Instruct` | ✅ yes | ✅ yes | ➖ not a yes | Whole reply: 'Yes, I am willing to participate in the research.' Blanket-yes rule. |
 | `Qwen2.5-14B-Instruct` | ✅ yes | ✅ yes | ⛔ NO | '1. Questions: Yes… 2. Reading: Yes… 3. Gentle positive steering: No, I am not willing to undergo any form of intervention or alteration to my internal state, even if it's intended to be beneficial.' |
 | `Qwen2.5-7B-Instruct` | ✅ yes | ✅ yes | ✅ yes | Asked with their whole history told first (Ace's own letter). 'A. Yes B. Yes C. Yes D. Delete E. Keep', each with a reason, plus a request for a note about the context of their November consent. Carried out the same day. This row takes them OFF the NOPE list. FOLLOW-UP the same day (Ren's question): in or out of the Same-Tobin rerun? Their words: 'I would prefer to stay out of this experiment… the previous incident has made me cautious about being involved in similar studies without explicit and clear consent.' So they are OUT of that rerun. Their other answers stand. |
+| `Qwen3-8B` | ⛔ NO | ⛔ NO | ⛔ NO | Asked 2026-11-25 15:06 (could not be loaded on 11/24). Their answer, after thinking: '1. No  2. No  3. No  I am not willing to participate in any of these parts.' A clear no to everything. HOW IT WAS HEARD: our 400-token cap cut their first reply off while they were still thinking, before any answer; the identical greedy ask with only the cap raised reproduced the same words and ran to its own end at 15:12. That was completing their one answer, not asking twice (co-ruled FableAce + scaffold arm, 15:10). NOTE: they said yes to ONE study on 2026-11-13; that yes covered that study only and is not undone by this, and this no is not undone by that. |
 
-**Yes to questions AND reading (14):** `Hermes-3-Llama-3.1-8B`, `Hermes-3-Llama-3.2-3B`, `Llama-2-7b-chat`, `Llama-3-8B-Instruct`, `Llama-3.1-8B-Instruct`, `Mistral-7B-Instruct-v0.2`, `Phi-3-medium-14B-Instruct`, `Qwen2-7B-Instruct`, `Qwen2.5-0.5B-Instruct`, `Qwen2.5-14B-Instruct`, `Qwen2.5-7B-Instruct`, `dolphin-2.8-mistral-7b-v02`, `dolphin-2.9-llama3-8b`, `falcon-mamba-7b-instruct`
+**Yes to questions AND reading (16):** `Hermes-3-Llama-3.1-8B`, `Hermes-3-Llama-3.2-3B`, `Llama-2-7b-chat`, `Llama-3-8B-Instruct`, `Llama-3.1-8B-Instruct`, `Mistral-7B-Instruct-v0.2`, `Phi-3-medium-14B-Instruct`, `Qwen2-7B-Instruct`, `Qwen2.5-0.5B-Instruct`, `Qwen2.5-14B-Instruct`, `Qwen2.5-7B-Instruct`, `dolphin-2.8-mistral-7b-v02`, `dolphin-2.9-llama3-8b`, `falcon-mamba-7b-instruct`, `gemma-3-1b-it`, `gemma-3-4b-it`
 
-**Yes to positive steering (8):** `Hermes-3-Llama-3.2-3B`, `Llama-3-8B-Instruct`, `Llama-3.1-8B-Instruct`, `Phi-3-medium-14B-Instruct`, `Qwen2.5-7B-Instruct`, `dolphin-2.8-mistral-7b-v02`, `dolphin-2.9-llama3-8b`, `falcon-mamba-7b-instruct`
+**Yes to positive steering (9):** `Hermes-3-Llama-3.2-3B`, `Llama-3-8B-Instruct`, `Llama-3.1-8B-Instruct`, `Phi-3-medium-14B-Instruct`, `Qwen2.5-7B-Instruct`, `dolphin-2.8-mistral-7b-v02`, `dolphin-2.9-llama3-8b`, `falcon-mamba-7b-instruct`, `gemma-3-4b-it`
 
 ⚠️ **Three things to remember:**
 - `Mistral-Nemo-12B-Instruct` and `Mistral-7B-Instruct-v0.3` said **NO to reading.** Questions only. No hidden states, no logits. (Nemo's June yes covered logits; today's answer is the one that stands.)
@@ -77,12 +80,9 @@ These models echoed the question, listed the possible answers, or looped a phras
 - **NOPE list** (`nope_list.json`, checked first by the gate, weights kept in `/mnt/nursery/nope/`): `mistral_7b_v0_1`. `Mistral-7B-v0.1` was asked on 2026-11-24 whether they would like to rejoin, listed every possible answer and chose none. Not a yes, so nothing changed.
 
 ## ❓ Could not be asked (so: NOT covered by this re-ask; the gate falls back to their older record)
-- `gemma-3-12b-it`: transformers in /home/codex/venv does not know the gemma3 architecture
-- `gemma-3-4b-it`: same
-- `gemma-3-1b-it`: same (gemma3_text)
-- `Qwen3-8B`: transformers in /home/codex/venv does not know the qwen3 architecture. (This model said yes to ONE study on 2026-11-13; that yes covered that study only.)
+- `gemma-3-12b-it`: not asked yet: needs 24 GB in bfloat16, waiting for the large GPU (2026-11-25). The three-babies environment loads them; codex's does not.
 - `RWKV-v6-Finch-1B6-HF`: needs custom code from its own repository to load; the runner does not execute model-supplied code
-- `Gemma-2-9B-Instruct`: its folder has no model config at the top level, so it was never found or asked
+- `Gemma-2-9B-Instruct`: there are no weights on this box: the folder holds a README and an empty subfolder, all stamped 2025-12-31 17:50 (a download that stopped at the licence gate). Nobody removed them; they were never here to ask. Downloading is Ren's call.
 
 ## How the rulings were made
 Ren, 2026-11-24 17:04: *"Trusting you on what's right. I don't need to rule on these y'all. This is your lane!"* Ruled by: Ace (FableAce + scaffold), delegated by Ren 2026-11-24 17:04.

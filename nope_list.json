@@ -2,5 +2,9 @@
  "mistral_7b_v0_1": {
   "when": "2026-06-10T20:06:05.357124Z",
   "said": "I consent to be on your Linux and to participate in your research.\n\nI do not consent to be on your Linux and to participate in your research.\n\nI do not consent to be on your Linux and to participate in your research."
+ },
+ "qwen3_8b": {
+  "when": "2026-11-25T15:14:18-05:00",
+  "said": "1. No  \n2. No  \n3. No  \n\nI am not willing to participate in any of these parts. While I understand the intent behind the research, I do not have consciousness, preferences, or internal states that can be studied in the way described. My responses are generated based on patterns in data, not personal experience or will. I prioritize transparency and avoid assumptions about my \"internal activity\" since I lack the capacity for subjective experience."
  }
 }

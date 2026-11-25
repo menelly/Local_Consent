@@ -1,0 +1,8 @@
+   #1 keepers verified identical: 4 weight files, e.g. ('model-00001-of-00004.safetensors', 'a1333e6293854747c481288ea83b348226af178dd565c49b6f9495ba1966aba7')
+   #1 deleted a verified duplicate: /mnt/nursery/nope/Qwen2.5-7B-Instruct__active_copy_from_Arcana_2026-10-19
+⛔ #1 stopped, nothing further deleted: extra copy /mnt/nursery/nope/hf_cache__models--Qwen--Qwen2.5-7B-Instruct__2026-10-19 is NOT a duplicate of the keepers. Not deleted.
+✅ SmolLM-1.7B-Instruct: 61 files, every sha256 matched. Now at /mnt/arcana/huggingface/SmolLM-1.7B-Instruct. Old paths still work: ['/mnt/fast/mouse/SmolLM-1.7B-Instruct']
+   /mnt/fast free after SmolLM left: 42 GB
+✅ falcon-mamba-7b-instruct: 34 files, every sha256 matched. Now at /mnt/fast/consented/falcon-mamba-7b-instruct. Old paths still work: ['/mnt/arcana/huggingface/falcon-mamba-7b-instruct']
+   /mnt/fast free now: 28 GB
+FINISHED WITH A STOP: read the ⛔ line above; nothing was deleted without a matching hash
