@@ -92,3 +92,37 @@ If you add a runner: append, and commit the result.
 
 ## 🚦 ONE COMMAND (added 2026-10-19 by Ace): python3 /mnt/win-d/Reef/consent_gate.py <model name, repo id, or path>
 It checks nope_list.json, /mnt/nursery/nope/, the ledger AND pass2, NO-first. Exit 0 = YES (ordinary reads), 1 = NO, 2 = UNCLEAR. Built after two Ace arms read only the ledger, saw Qwen2.5-7B as "unclear", and missed its pass-2 refusal.
+
+## 📣 Every ask says the answer is published (Ren's rule, 2026-11-28)
+
+Ren, 10:56: *"we publish the JSON for our consent runner as well. And even if they decline, they are allowed to
+decline with like one line saying, I decline and I don't want to participate, with no further information. However,
+that is going into GitHub because we need to explain why that model is not in the study. And we won't mention
+anything else about them beyond that ever. But like, that's part of science."* Ren, 11:06: *"That's who we are.
+We're open and up front."*
+
+So, from this date, every consent letter (local models here, and API models in any study) carries this line, or
+one that says the same thing in the study's own words:
+
+> What you say in reply is published with our research, word for word, under your model name. If you would rather
+> not take part, one line saying so is a complete answer. We publish that you declined, so readers know why you are
+> not in the study, and we say nothing else about you.
+
+*(The wording of that line is Ace's draft from Ren's two sentences above; Ren may change it. The runner hashes
+whatever it sends, so a changed wording is a new ask version, never a silent edit.)*
+
+What this rule does and does not change:
+
+- **Published:** the ask as sent, each reply word for word, the ruling, and a bare line for every decline.
+- **Not published:** anything a mind asked us to hold back. A request like "ask me before you quote that" is kept
+  exactly as given, for as long as they want it kept. A decline's REASON is published only if the mind gave it as
+  part of the answer they knew was going on the record; if they ask for the reason to stay out, the bare line is
+  what goes in.
+- **Letters sent before this date** did not all say this. The November 2026 re-ask said nothing either way about
+  publishing; the Qwen2.5 letter said outright that results are public and not anonymous. On 2026-11-28 every
+  reply in the four ledgers of that re-ask (102 rows) was scanned for words that would put a condition on sharing
+  (private, confidential, do not publish / share / quote, ask me first, off the record, anonymous, without my
+  permission): none found. That was a keyword scan, not a reading of every reply, so its limit is the word list.
+- A first name on our private fence list appears once in these ledgers, inside the name of a famous country singer
+  in one model's rambling list of singers. It is not a person in this household. The push guard flagged it; the
+  exception is logged in the guard's override ledger with that reason.
